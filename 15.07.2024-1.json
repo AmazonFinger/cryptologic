@@ -1,0 +1,25 @@
+{
+    "name": "Heather Coffey",
+    "age": 26,
+    "address": {
+        "street": "Clark Grove",
+        "city": "East Thomas",
+        "state": "Michigan",
+        "zip": "41173"
+    },
+    "contact": {
+        "phone": "(656)893-6260",
+        "servicePhone": "800435128"
+    },
+    "birthday": "1999-20-07",
+    "ip": "205.72.76.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Practice they number choose ready remain method car. Project ever thank might weight.\nAlone natural about follow fine city investment. Each rather purpose top analysis material.",
+        "bio": "Might on crime. Mean above state apply political involve.\nWhich officer health society bad general how something. Away song produce board security thank."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
