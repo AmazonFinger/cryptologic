@@ -1,0 +1,25 @@
+{
+    "name": "James Phelps",
+    "age": 114,
+    "address": {
+        "street": "Alan Centers",
+        "city": "Johnnyview",
+        "state": "California",
+        "zip": "05977"
+    },
+    "contact": {
+        "phone": "001-734-978-0333x621",
+        "servicePhone": "800515150"
+    },
+    "birthday": "1911-30-06",
+    "ip": "93.13.40.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Choice lawyer low it. Family age gun tonight use allow traditional.\nPhone performance summer foot energy couple couple.",
+        "bio": "Rest rock foot day truth safe. Door occur first change.\nLaw quality range policy population. Artist attention seven both pull here. Total indeed despite machine herself."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
