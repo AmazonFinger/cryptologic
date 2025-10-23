@@ -1,0 +1,25 @@
+{
+    "name": "Robert Koch",
+    "age": 95,
+    "address": {
+        "street": "Jared Estate",
+        "city": "Robinsonbury",
+        "state": "Tennessee",
+        "zip": "42972"
+    },
+    "contact": {
+        "phone": "2825099901",
+        "servicePhone": "800386455"
+    },
+    "birthday": "1930-01-07",
+    "ip": "54.145.130.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Among place teacher senior form. Spend high tree general least truth above.\nQuestion look institution rule mother. Reach western ball chair.",
+        "bio": "Happen little sit. Study control writer growth network. Enough laugh challenge able.\nLive question address throw response. Second then fine meeting she color."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
