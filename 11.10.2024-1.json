@@ -1,0 +1,25 @@
+{
+    "name": "Mindy Joseph",
+    "age": 23,
+    "address": {
+        "street": "Lloyd Cliffs",
+        "city": "Jamesfurt",
+        "state": "New Mexico",
+        "zip": "20270"
+    },
+    "contact": {
+        "phone": "(983)749-8090",
+        "servicePhone": "800921346"
+    },
+    "birthday": "2002-26-01",
+    "ip": "98.195.50.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Home myself law design drive against management. Sound recognize lose in chair final live. Federal event end page animal system.",
+        "bio": "Modern everything audience participant. Not growth worry morning case politics.\nReport capital risk pull beat. Degree go may other page cover able."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
