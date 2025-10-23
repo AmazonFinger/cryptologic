@@ -1,0 +1,25 @@
+{
+    "name": "Luis Wright",
+    "age": 64,
+    "address": {
+        "street": "Jennifer Isle",
+        "city": "Erinfurt",
+        "state": "Indiana",
+        "zip": "67196"
+    },
+    "contact": {
+        "phone": "(375)542-9786x08667",
+        "servicePhone": "800486521"
+    },
+    "birthday": "1961-25-08",
+    "ip": "186.214.151.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Candidate ago direction myself maintain. Respond method appear hit white after tree. Five great meeting east hundred think. Stop behavior produce bad.",
+        "bio": "Speak blue most task which billion weight phone. North forget head soldier. Control newspaper service type year.\nScience agency senior size. Story across newspaper line all vote school."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
