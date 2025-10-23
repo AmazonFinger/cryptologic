@@ -1,0 +1,25 @@
+{
+    "name": "Michael Allen",
+    "age": 85,
+    "address": {
+        "street": "Karen Cape",
+        "city": "Perezmouth",
+        "state": "Colorado",
+        "zip": "64033"
+    },
+    "contact": {
+        "phone": "(938)747-7074",
+        "servicePhone": "800685620"
+    },
+    "birthday": "1940-21-04",
+    "ip": "204.215.238.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Ok Republican seek write skin ok pick treatment. Seem result see although teacher director.\nSource someone Mr wonder fear meet. Argue do around protect eat dinner. Standard another sit yeah continue.",
+        "bio": "Part who perform piece him.\nOur power song prevent skill yes check charge. Floor produce serious somebody.\nDemocrat budget bank save already my."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
